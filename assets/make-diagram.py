@@ -28,8 +28,9 @@ COLORS = {
 nodes = {}   # id -> dict(x, y, w, cls, title, sub, pill)
 
 
-def node(nid, x, y, w, cls, title, sub="", pill=False):
-    nodes[nid] = dict(x=x, y=y, w=w, cls=cls, title=title, sub=sub, pill=pill)
+def node(nid, x, y, w, cls, title, sub="", pill=False, group=None):
+    """group: blocks (title, sub) drawn side by side inside the node's frame."""
+    nodes[nid] = dict(x=x, y=y, w=w, cls=cls, title=title, sub=sub, pill=pill, group=group)
 
 
 # ---- layout -------------------------------------------------------------
@@ -47,7 +48,7 @@ for i, (nid, cls, t, s, pill) in enumerate([
     ("P2", "person", "Human", "task + start questions", True),
     ("L2", "leader", "Leader", "reads lessons, decides, staffs", False),
     ("D2", "doer", "Doer", "leader or stronger model", False),
-    ("V2", "reviewer", "Reviewer", "senior + specialist checks", False),
+    ("V2", "reviewer", "Senior reviewer", "+ specialist checks", False),
     ("R2", "infra", "Report page", "+ lesson line", True),
     ("S2", "person", "Human sign-off", "if the result drives a decision", True),
 ]):
@@ -63,19 +64,23 @@ for i, (nid, cls, t, s, pill) in enumerate([
     ("PL", "doer", "Planner", "subtasks ranked by impact", False),
     ("VP", "reviewer", "Senior reviewer", "checks the plan", False),
     ("EX", "doer", "Executors", "one per subtask", False),
-    ("VE", "reviewer", "Reviewers", "senior + specialist, every result", False),
+    ("VE", "reviewer", "", "", False),
     ("LOG", "infra", "Log", "results, verdicts, dependencies", False),
     ("W", "doer", "Writer", "final report", False),
-    ("VF", "reviewer", "Reviewers + adversary", "final report", False),
+    ("VF", "reviewer", "", "", False),
     ("R3", "infra", "Report page", "+ lesson line", True),
     ("S3", "person", "Human sign-off", "if the result drives a decision", True),
 ]):
     node(nid, x3, ys3 + i * STEP, 210, cls, t, s, pill)
+pair = [("Senior", "reviewer"), ("Specialist", "reviewer")]
+nodes["VE"]["group"] = pair
+nodes["VF"]["group"] = pair
 node("A3", 865, nodes["VE"]["y"], 106, "optadv", "Adversary", "key results only")
+node("AF", 865, nodes["VF"]["y"], 106, "adversary", "Adversary", "final report")
 
 panels = [
     (20, P1Y, 430, 122, "Mode 1 · Answer directly"),
-    (20, P2Y, 430, 440, "Mode 2 · Work and review"),
+    (20, P2Y, 430, 610, "Mode 2 · Work and review"),
     (470, P3Y, 450, 740, "Mode 3 · Mission loop"),
 ]
 
@@ -85,7 +90,7 @@ for seq, dashed_last in ((["P2", "L2", "D2", "V2", "R2", "S2"], True),
                          (["P3", "L3", "PL", "VP", "EX", "VE", "LOG", "W", "VF", "R3", "S3"], True)):
     for a, b in zip(seq, seq[1:]):
         straight.append((a, b, dashed_last and b.startswith("S")))
-links = [("V2", "O2"), ("VE", "A3")]               # dashed, no arrow
+links = [("V2", "O2"), ("VE", "A3"), ("VF", "AF")]               # dashed, no arrow
 # loops on the left side: (from, to, bulge, label, label inside the loop)
 loops = [("V2", "D2", 34, "redo", False), ("L2", "P2", 34, "escalate", False),
          ("VE", "EX", 34, "redo", True), ("LOG", "EX", 80, "reopen", False), ("L3", "P3", 34, "escalate", False)]
@@ -97,7 +102,7 @@ routes = {
     "m3": ["P3", "L3", "PL", "VP", "EX", "VE", "~EX", "VE", "LOG", "~EX", "VE", "LOG",
            "W", "VF", "R3", "S3"],
 }
-companions = {"V2": ["O2"], "VE": ["A3"]}   # side nodes that light up with a node
+companions = {"V2": ["O2"], "VE": ["A3"], "VF": ["AF"]}   # side nodes that light up with a node
 
 
 # ---- geometry helpers ----------------------------------------------------
@@ -227,8 +232,6 @@ style = """
 .hl{fill:none;stroke:var(--tok);stroke-width:3;opacity:0}
 .halo{fill:var(--tok);opacity:.25}
 .dot{fill:var(--tok);stroke:var(--bg);stroke-width:2}
-.leg{fill:var(--text);font-size:11.5px}
-.legh{fill:var(--text);font-size:12px;font-weight:600}
 @media (prefers-reduced-motion:reduce){.tk{display:none}.ants,.hl{animation:none!important}}
 """
 out.append("<style>" + style + "\n" + "\n".join(css_anims) + "</style>")
@@ -266,30 +269,27 @@ for nid, n in nodes.items():
     x0, y0 = n["x"] - n["w"] / 2, n["y"] - NH / 2
     rx = NH / 2 if n["pill"] else 8
     dash = f' stroke-dasharray="{da}"' if da else ""
-    out.append(f'<rect x="{x0}" y="{y0}" width="{n["w"]}" height="{NH}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{dash}/>')
+    if n["group"]:
+        out.append(f'<rect x="{x0}" y="{y0}" width="{n["w"]}" height="{NH}" rx="{rx}" fill="none" stroke="{stroke}" stroke-width="{sw}"/>')
+        pad, k = 4, len(n["group"])
+        bw = (n["w"] - pad * (k + 1)) / k
+        for i, (t, sub) in enumerate(n["group"]):
+            bx = x0 + pad + i * (bw + pad)
+            cx = bx + bw / 2
+            out.append(f'<rect x="{bx}" y="{y0 + pad}" width="{bw}" height="{NH - 2 * pad}" rx="5" fill="{fill}" stroke="{stroke}" stroke-width="1"/>')
+            out.append(f'<text x="{cx}" y="{n["y"] - 2}" text-anchor="middle" fill="{txt}" class="nt">{esc(t)}</text>')
+            out.append(f'<text x="{cx}" y="{n["y"] + 12}" text-anchor="middle" fill="{txt}" class="ns">{esc(sub)}</text>')
+    else:
+        out.append(f'<rect x="{x0}" y="{y0}" width="{n["w"]}" height="{NH}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{dash}/>')
     if nid in highlights:
         out.append(f'<rect class="hl {highlights[nid]}" x="{x0 - 4}" y="{y0 - 4}" width="{n["w"] + 8}" height="{NH + 8}" rx="{rx + 4}"/>')
+    if n["group"]:
+        continue
     if n["sub"]:
         out.append(f'<text x="{n["x"]}" y="{n["y"] - 3}" text-anchor="middle" fill="{txt}" class="nt">{esc(n["title"])}</text>')
         out.append(f'<text x="{n["x"]}" y="{n["y"] + 13}" text-anchor="middle" fill="{txt}" class="ns">{esc(n["sub"])}</text>')
     else:
         out.append(f'<text x="{n["x"]}" y="{n["y"] + 5}" text-anchor="middle" fill="{txt}" class="nt">{esc(n["title"])}</text>')
-
-# how review works, bottom left
-lx, ly = 20, 608
-out.append(f'<rect class="panel" x="{lx}" y="{ly}" width="430" height="152" rx="10"/>')
-out.append(f'<text class="legh" x="{lx + 16}" y="{ly + 24}">How review works</text>')
-review = [
-    ("", "A reviewer never wrote the work and sees only its files."),
-    ("Senior: ", "meets its done criterion? fits earlier results?"),
-    ("Specialist: ", "reruns the code, recomputes a number, checks sources."),
-    ("Adversary: ", "tries to break key results and the final report."),
-    ("Major issue: ", "redo with the issues; after 2 redos, a human decides."),
-    ("Earlier result wrong: ", "reopen it and everything built on it."),
-]
-for i, (head, text) in enumerate(review):
-    y = ly + 48 + i * 19
-    out.append(f'<text class="leg" x="{lx + 16}" y="{y}"><tspan font-weight="600">{esc(head)}</tspan>{esc(text)}</text>')
 
 out.extend(token_svg)
 out.append("</svg>")

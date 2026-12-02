@@ -36,7 +36,7 @@ def node(nid, x, y, w, cls, title, sub="", pill=False):
 # Mode 1: one row, top left
 P1Y = 20
 m1y = P1Y + 78
-node("P1", 95, m1y, 120, "person", "Person", "task", pill=True)
+node("P1", 95, m1y, 120, "person", "Human", "task", pill=True)
 node("L1", 235, m1y, 120, "leaderdoer", "Leader", "does the work")
 node("R1", 375, m1y, 120, "infra", "Result", pill=True)
 
@@ -44,34 +44,34 @@ node("R1", 375, m1y, 120, "infra", "Result", pill=True)
 P2Y = 150
 x2, ys = 205, P2Y + 75
 for i, (nid, cls, t, s, pill) in enumerate([
-    ("P2", "person", "Person", "task + start questions", True),
+    ("P2", "person", "Human", "task + start questions", True),
     ("L2", "leader", "Leader", "reads lessons, decides, staffs", False),
     ("D2", "doer", "Doer", "leader or stronger model", False),
-    ("V2", "reviewer", "Reviewer", "fresh context", False),
+    ("V2", "reviewer", "Reviewer", "senior + specialist checks", False),
     ("R2", "infra", "Report page", "+ lesson line", True),
-    ("S2", "person", "Person sign-off", "if the result drives a decision", True),
+    ("S2", "person", "Human sign-off", "if the result drives a decision", True),
 ]):
     node(nid, x2, ys + i * STEP, 210, cls, t, s, pill)
-node("O2", 382, nodes["V2"]["y"], 116, "optional", "Reviewer", "other model family")
+node("O2", 382, nodes["V2"]["y"], 116, "optional", "Reviewer", "other family, if any")
 
 # Mode 3: right column
 P3Y = 20
 x3, ys3 = 692, P3Y + 75
 for i, (nid, cls, t, s, pill) in enumerate([
-    ("P3", "person", "Person", "task + start questions", True),
+    ("P3", "person", "Human", "task + start questions", True),
     ("L3", "leader", "Leader", "reads lessons, routes, applies rules", False),
     ("PL", "doer", "Planner", "subtasks ranked by impact", False),
-    ("VP", "reviewer", "Reviewer", "plan", False),
+    ("VP", "reviewer", "Senior reviewer", "checks the plan", False),
     ("EX", "doer", "Executors", "one per subtask", False),
-    ("VE", "reviewer", "Reviewers", "every step", False),
+    ("VE", "reviewer", "Reviewers", "senior + specialist, every result", False),
     ("LOG", "infra", "Log", "results, verdicts, dependencies", False),
     ("W", "doer", "Writer", "final report", False),
     ("VF", "reviewer", "Reviewers + adversary", "final report", False),
     ("R3", "infra", "Report page", "+ lesson line", True),
-    ("S3", "person", "Person sign-off", "if the result drives a decision", True),
+    ("S3", "person", "Human sign-off", "if the result drives a decision", True),
 ]):
     node(nid, x3, ys3 + i * STEP, 210, cls, t, s, pill)
-node("A3", 865, nodes["VE"]["y"], 106, "optadv", "Adversary", "key steps")
+node("A3", 865, nodes["VE"]["y"], 106, "optadv", "Adversary", "key results only")
 
 panels = [
     (20, P1Y, 430, 122, "Mode 1 · Answer directly"),
@@ -275,27 +275,21 @@ for nid, n in nodes.items():
     else:
         out.append(f'<text x="{n["x"]}" y="{n["y"] + 5}" text-anchor="middle" fill="{txt}" class="nt">{esc(n["title"])}</text>')
 
-# legend, bottom left
+# how review works, bottom left
 lx, ly = 20, 608
 out.append(f'<rect class="panel" x="{lx}" y="{ly}" width="430" height="152" rx="10"/>')
-out.append(f'<text class="legh" x="{lx + 16}" y="{ly + 24}">Legend</text>')
-items = [("leader", "Leader: decides and routes"), ("doer", "Doer"),
-         ("reviewer", "Reviewer"), ("adversary", "Adversary"),
-         ("person", "Person"), ("infra", "Result, report, shared log"),
-         ("optional", "Dashed box: optional")]
-for i, (cls, label) in enumerate(items):
-    fill, stroke, _, sw, da = COLORS[cls]
-    cx = lx + 16 + (i % 2) * 205
-    cy = ly + 40 + (i // 2) * 22
-    dash = f' stroke-dasharray="3 2"' if da else ""
-    out.append(f'<rect x="{cx}" y="{cy}" width="22" height="14" rx="3" fill="{fill}" stroke="{stroke}" stroke-width="1.5"{dash}/>')
-    out.append(f'<text class="leg" x="{cx + 30}" y="{cy + 11}">{esc(label)}</text>')
-cx, cy = lx + 16 + 205, ly + 40 + 3 * 22
-out.append(f'<path class="edge ants" d="M{cx},{cy + 7} H{cx + 22}"/>')
-out.append(f'<text class="leg" x="{cx + 30}" y="{cy + 11}">Sent back, or only if needed</text>')
-cy += 22
-out.append(f'<circle cx="{lx + 27}" cy="{cy + 7}" r="6" class="dot"/>')
-out.append(f'<text class="leg" x="{lx + 46}" y="{cy + 11}">One run through each mode, with a redo and a reopened result</text>')
+out.append(f'<text class="legh" x="{lx + 16}" y="{ly + 24}">How review works</text>')
+review = [
+    ("", "A reviewer never wrote the work and sees only its files."),
+    ("Senior: ", "meets its done criterion? fits earlier results?"),
+    ("Specialist: ", "reruns the code, recomputes a number, checks sources."),
+    ("Adversary: ", "tries to break key results and the final report."),
+    ("Major issue: ", "redo with the issues; after 2 redos, a human decides."),
+    ("Earlier result wrong: ", "reopen it and everything built on it."),
+]
+for i, (head, text) in enumerate(review):
+    y = ly + 48 + i * 19
+    out.append(f'<text class="leg" x="{lx + 16}" y="{y}"><tspan font-weight="600">{esc(head)}</tspan>{esc(text)}</text>')
 
 out.extend(token_svg)
 out.append("</svg>")

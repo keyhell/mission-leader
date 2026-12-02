@@ -41,7 +41,7 @@ CHALLENGE: none | <earlier item ID>: <what is wrong>, <evidence>
 - Accept the item only when every required reviewer returned a readable verdict with no [major] issue.
 - A missing, unreadable, or timed-out verdict is a failed review, not a pass: retry it once with a narrower brief, then use the fallback reviewer (`references/staffing.md`), or mark the item unverified and escalate.
 - Otherwise the author redoes the item with all verdicts attached, and the same reviewers check it again.
-- After 2 redos, stop and escalate to the person with the open issues.
+- After 2 redos, stop and escalate to the human with the open issues.
 - Forward [minor] issues to the next steps and to the writer, who must address them or list them as limitations.
 
 ## Reopen rule

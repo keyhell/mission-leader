@@ -30,14 +30,14 @@ mission-leader: first-time set-up. I checked this environment:
 
 Goal: <one or two sentences>
 Inputs: <files, data, sources>
-Constraints: <tools, things not to do, any limits the person set on time, tokens, or money>
+Constraints: <tools, things not to do, any limits the human set on time, tokens, or money>
 Done criteria:
 1. <checkable criterion>
 2. ...
 Mode: <1 | 2 | 3> because <one line>
 Plan approval: not required | <name>
 Sign-off: not required | pending | <name>, <date>
-Open questions: none | <question, recommendation> (when no person could answer)
+Open questions: none | <question, recommendation> (when no human could answer)
 ```
 
 ## Lessons file (`mission-lessons.md`)

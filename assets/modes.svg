@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 780" width="940" height="780" role="img" aria-labelledby="ttl dsc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="ttl">mission-leader: three modes</title>
-<desc id="dsc">Mode 1: the leader does the work itself. Mode 2: a doer does the work and an independent reviewer checks it, sending it back for a redo when needed. Mode 3: a planner, executors, reviewers and a writer run the mission; results go to a shared log, and wrong earlier results are reopened. An animated dot follows one run through each mode.</desc>
+<desc id="dsc">Mode 1: the leader does the work itself. Mode 2: a doer does the work and an independent reviewer checks it, sending it back for a redo when needed. Mode 3: a planner, executors, reviewers and a writer run the mission: the planner splits the task into subtasks, each subtask gets its own executor and review, results go to a shared log, and wrong earlier results are reopened. An animated dot follows one run through each mode.</desc>
 <style>
 :root{--bg:#ffffff;--panel:#f6f8fa;--border:#d0d7de;--text:#1f2328;--muted:#57606a;--edge:#6e7781;--tok:#ec4899}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--edge:#8b949e;--tok:#f472b6}}
@@ -15,6 +15,7 @@
 .ah{fill:var(--edge)}
 .nt{font-size:13px;font-weight:600}
 .ns{font-size:10.5px}
+.gt{font-size:12px;font-weight:600}
 .hl{fill:none;stroke:var(--tok);stroke-width:3;opacity:0}
 .halo{fill:var(--tok);opacity:.25}
 .dot{fill:var(--tok);stroke:var(--bg);stroke-width:2}
@@ -48,36 +49,36 @@
 .hl-m2-R2{animation:hl-m2-R2 11.01s linear infinite}
 @keyframes hl-m2-S2{0%{opacity:0}84.374%{opacity:0}85.646%{opacity:1}100.000%{opacity:1}99.991%{opacity:0}100%{opacity:0}}
 .hl-m2-S2{animation:hl-m2-S2 11.01s linear infinite}
-@keyframes mv-m3{0.000%{transform:translate(692.0px,95.0px)}3.133%{transform:translate(692.0px,95.0px)}4.982%{transform:translate(692.0px,157.0px)}8.115%{transform:translate(692.0px,157.0px)}9.964%{transform:translate(692.0px,219.0px)}13.097%{transform:translate(692.0px,219.0px)}14.947%{transform:translate(692.0px,281.0px)}18.079%{transform:translate(692.0px,281.0px)}19.929%{transform:translate(692.0px,343.0px)}23.061%{transform:translate(692.0px,343.0px)}24.911%{transform:translate(692.0px,405.0px)}28.044%{transform:translate(692.0px,405.0px)}31.181%{transform:translate(587.0px,399.0px)}31.419%{transform:translate(579.1px,398.4px)}31.630%{transform:translate(572.2px,396.9px)}31.819%{transform:translate(566.3px,394.4px)}31.990%{transform:translate(561.6px,391.2px)}32.148%{transform:translate(557.9px,387.4px)}32.297%{transform:translate(555.2px,383.2px)}32.440%{transform:translate(553.6px,378.7px)}32.580%{transform:translate(553.1px,374.0px)}32.720%{transform:translate(553.6px,369.3px)}32.863%{transform:translate(555.2px,364.8px)}33.011%{transform:translate(557.9px,360.6px)}33.169%{transform:translate(561.6px,356.8px)}33.341%{transform:translate(566.3px,353.6px)}33.530%{transform:translate(572.2px,351.1px)}33.740%{transform:translate(579.1px,349.6px)}33.978%{transform:translate(587.0px,349.0px)}37.116%{transform:translate(692.0px,343.0px)}40.248%{transform:translate(692.0px,343.0px)}42.098%{transform:translate(692.0px,405.0px)}45.231%{transform:translate(692.0px,405.0px)}47.080%{transform:translate(692.0px,467.0px)}50.213%{transform:translate(692.0px,467.0px)}53.350%{transform:translate(587.0px,461.0px)}53.910%{transform:translate(568.3px,459.7px)}54.405%{transform:translate(552.1px,456.2px)}54.846%{transform:translate(538.4px,450.7px)}55.243%{transform:translate(527.1px,443.5px)}55.606%{transform:translate(518.4px,435.0px)}55.944%{transform:translate(512.2px,425.6px)}56.266%{transform:translate(508.4px,415.4px)}56.580%{transform:translate(507.2px,405.0px)}56.894%{transform:translate(508.4px,394.6px)}57.215%{transform:translate(512.2px,384.4px)}57.553%{transform:translate(518.4px,375.0px)}57.916%{transform:translate(527.2px,366.5px)}58.314%{transform:translate(538.4px,359.3px)}58.755%{transform:translate(552.1px,353.8px)}59.250%{transform:translate(568.3px,350.3px)}59.809%{transform:translate(587.0px,349.0px)}62.947%{transform:translate(692.0px,343.0px)}66.079%{transform:translate(692.0px,343.0px)}67.929%{transform:translate(692.0px,405.0px)}71.061%{transform:translate(692.0px,405.0px)}72.911%{transform:translate(692.0px,467.0px)}76.044%{transform:translate(692.0px,467.0px)}77.893%{transform:translate(692.0px,529.0px)}81.026%{transform:translate(692.0px,529.0px)}82.876%{transform:translate(692.0px,591.0px)}86.008%{transform:translate(692.0px,591.0px)}87.858%{transform:translate(692.0px,653.0px)}90.990%{transform:translate(692.0px,653.0px)}92.840%{transform:translate(692.0px,715.0px)}100.000%{transform:translate(692.0px,715.0px)}}
-@keyframes fd-m3{0%{opacity:0}0.537%{opacity:0}2.596%{opacity:0}3.133%{opacity:1}4.445%{opacity:1}5.519%{opacity:0}7.578%{opacity:0}8.115%{opacity:1}9.427%{opacity:1}10.501%{opacity:0}12.560%{opacity:0}13.097%{opacity:1}14.410%{opacity:1}15.484%{opacity:0}17.542%{opacity:0}18.079%{opacity:1}19.392%{opacity:1}20.466%{opacity:0}22.524%{opacity:0}23.061%{opacity:1}24.374%{opacity:1}25.448%{opacity:0}27.507%{opacity:0}28.044%{opacity:1}36.579%{opacity:1}37.653%{opacity:0}39.711%{opacity:0}40.248%{opacity:1}41.561%{opacity:1}42.635%{opacity:0}44.694%{opacity:0}45.231%{opacity:1}46.543%{opacity:1}47.617%{opacity:0}49.676%{opacity:0}50.213%{opacity:1}62.410%{opacity:1}63.484%{opacity:0}65.542%{opacity:0}66.079%{opacity:1}67.392%{opacity:1}68.466%{opacity:0}70.524%{opacity:0}71.061%{opacity:1}72.374%{opacity:1}73.448%{opacity:0}75.507%{opacity:0}76.044%{opacity:1}77.356%{opacity:1}78.430%{opacity:0}80.489%{opacity:0}81.026%{opacity:1}82.338%{opacity:1}83.413%{opacity:0}85.471%{opacity:0}86.008%{opacity:1}87.321%{opacity:1}88.395%{opacity:0}90.453%{opacity:0}90.990%{opacity:1}92.303%{opacity:1}93.377%{opacity:0}100%{opacity:0}}
-.tk-m3{animation:mv-m3 22.35s linear infinite}
-.tk-m3 circle{animation:fd-m3 22.35s linear infinite}
-@keyframes hl-m3-P3{0%{opacity:0}0.004%{opacity:0}0.090%{opacity:1}3.133%{opacity:1}3.670%{opacity:0}100%{opacity:0}}
-.hl-m3-P3{animation:hl-m3-P3 22.35s linear infinite}
-@keyframes hl-m3-L3{0%{opacity:0}4.445%{opacity:0}5.072%{opacity:1}8.115%{opacity:1}8.652%{opacity:0}100%{opacity:0}}
-.hl-m3-L3{animation:hl-m3-L3 22.35s linear infinite}
-@keyframes hl-m3-PL{0%{opacity:0}9.427%{opacity:0}10.054%{opacity:1}13.097%{opacity:1}13.634%{opacity:0}100%{opacity:0}}
-.hl-m3-PL{animation:hl-m3-PL 22.35s linear infinite}
-@keyframes hl-m3-VP{0%{opacity:0}14.410%{opacity:0}15.036%{opacity:1}18.079%{opacity:1}18.616%{opacity:0}100%{opacity:0}}
-.hl-m3-VP{animation:hl-m3-VP 22.35s linear infinite}
-@keyframes hl-m3-EX{0%{opacity:0}19.392%{opacity:0}20.018%{opacity:1}23.061%{opacity:1}23.598%{opacity:0}36.579%{opacity:0}37.205%{opacity:1}40.248%{opacity:1}40.785%{opacity:0}62.410%{opacity:0}63.036%{opacity:1}66.079%{opacity:1}66.616%{opacity:0}100%{opacity:0}}
-.hl-m3-EX{animation:hl-m3-EX 22.35s linear infinite}
-@keyframes hl-m3-VE{0%{opacity:0}24.374%{opacity:0}25.001%{opacity:1}28.044%{opacity:1}28.581%{opacity:0}41.561%{opacity:0}42.188%{opacity:1}45.231%{opacity:1}45.768%{opacity:0}67.392%{opacity:0}68.018%{opacity:1}71.061%{opacity:1}71.598%{opacity:0}100%{opacity:0}}
-.hl-m3-VE{animation:hl-m3-VE 22.35s linear infinite}
-@keyframes hl-m3-A3{0%{opacity:0}24.374%{opacity:0}25.001%{opacity:1}28.044%{opacity:1}28.581%{opacity:0}41.561%{opacity:0}42.188%{opacity:1}45.231%{opacity:1}45.768%{opacity:0}67.392%{opacity:0}68.018%{opacity:1}71.061%{opacity:1}71.598%{opacity:0}100%{opacity:0}}
-.hl-m3-A3{animation:hl-m3-A3 22.35s linear infinite}
-@keyframes hl-m3-LOG{0%{opacity:0}46.543%{opacity:0}47.170%{opacity:1}50.213%{opacity:1}50.750%{opacity:0}72.374%{opacity:0}73.001%{opacity:1}76.044%{opacity:1}76.581%{opacity:0}100%{opacity:0}}
-.hl-m3-LOG{animation:hl-m3-LOG 22.35s linear infinite}
-@keyframes hl-m3-W{0%{opacity:0}77.356%{opacity:0}77.983%{opacity:1}81.026%{opacity:1}81.563%{opacity:0}100%{opacity:0}}
-.hl-m3-W{animation:hl-m3-W 22.35s linear infinite}
-@keyframes hl-m3-VF{0%{opacity:0}82.338%{opacity:0}82.965%{opacity:1}86.008%{opacity:1}86.545%{opacity:0}100%{opacity:0}}
-.hl-m3-VF{animation:hl-m3-VF 22.35s linear infinite}
-@keyframes hl-m3-AF{0%{opacity:0}82.338%{opacity:0}82.965%{opacity:1}86.008%{opacity:1}86.545%{opacity:0}100%{opacity:0}}
-.hl-m3-AF{animation:hl-m3-AF 22.35s linear infinite}
-@keyframes hl-m3-R3{0%{opacity:0}87.321%{opacity:0}87.947%{opacity:1}90.990%{opacity:1}91.527%{opacity:0}100%{opacity:0}}
-.hl-m3-R3{animation:hl-m3-R3 22.35s linear infinite}
-@keyframes hl-m3-S3{0%{opacity:0}92.303%{opacity:0}92.929%{opacity:1}100.000%{opacity:1}99.996%{opacity:0}100%{opacity:0}}
-.hl-m3-S3{animation:hl-m3-S3 22.35s linear infinite}</style>
+@keyframes mv-m3{0.000%{transform:translate(700.0px,95.0px)}2.093%{transform:translate(700.0px,95.0px)}3.328%{transform:translate(700.0px,157.0px)}5.421%{transform:translate(700.0px,157.0px)}6.657%{transform:translate(700.0px,219.0px)}8.750%{transform:translate(700.0px,219.0px)}9.985%{transform:translate(700.0px,281.0px)}12.078%{transform:translate(700.0px,281.0px)}14.074%{transform:translate(621.3px,343.0px)}16.167%{transform:translate(621.3px,343.0px)}18.163%{transform:translate(700.0px,405.0px)}20.256%{transform:translate(700.0px,405.0px)}21.492%{transform:translate(700.0px,467.0px)}23.584%{transform:translate(700.0px,467.0px)}25.979%{transform:translate(820.0px,461.0px)}26.103%{transform:translate(826.1px,459.7px)}26.229%{transform:translate(831.3px,456.2px)}26.371%{transform:translate(835.8px,450.7px)}26.531%{transform:translate(839.5px,443.5px)}26.709%{transform:translate(842.3px,435.0px)}26.902%{transform:translate(844.3px,425.6px)}27.105%{transform:translate(845.5px,415.4px)}27.314%{transform:translate(845.9px,405.0px)}27.522%{transform:translate(845.5px,394.6px)}27.725%{transform:translate(844.3px,384.4px)}27.918%{transform:translate(842.3px,375.0px)}28.096%{transform:translate(839.5px,366.5px)}28.256%{transform:translate(835.8px,359.3px)}28.398%{transform:translate(831.3px,353.8px)}28.524%{transform:translate(826.1px,350.3px)}28.648%{transform:translate(820.0px,349.0px)}31.043%{transform:translate(700.0px,343.0px)}33.135%{transform:translate(700.0px,343.0px)}34.371%{transform:translate(700.0px,405.0px)}36.464%{transform:translate(700.0px,405.0px)}38.859%{transform:translate(580.0px,399.0px)}39.017%{transform:translate(572.1px,398.4px)}39.158%{transform:translate(565.2px,396.9px)}39.284%{transform:translate(559.3px,394.4px)}39.399%{transform:translate(554.6px,391.2px)}39.504%{transform:translate(550.9px,387.4px)}39.604%{transform:translate(548.2px,383.2px)}39.699%{transform:translate(546.6px,378.7px)}39.793%{transform:translate(546.1px,374.0px)}39.886%{transform:translate(546.6px,369.3px)}39.982%{transform:translate(548.2px,364.8px)}40.081%{transform:translate(550.9px,360.6px)}40.187%{transform:translate(554.6px,356.8px)}40.301%{transform:translate(559.3px,353.6px)}40.427%{transform:translate(565.2px,351.1px)}40.568%{transform:translate(572.1px,349.6px)}40.727%{transform:translate(580.0px,349.0px)}43.122%{transform:translate(700.0px,343.0px)}45.214%{transform:translate(700.0px,343.0px)}46.450%{transform:translate(700.0px,405.0px)}48.543%{transform:translate(700.0px,405.0px)}49.779%{transform:translate(700.0px,467.0px)}51.871%{transform:translate(700.0px,467.0px)}54.266%{transform:translate(820.0px,461.0px)}54.390%{transform:translate(826.1px,459.7px)}54.516%{transform:translate(831.3px,456.2px)}54.658%{transform:translate(835.8px,450.7px)}54.818%{transform:translate(839.5px,443.5px)}54.996%{transform:translate(842.3px,435.0px)}55.189%{transform:translate(844.3px,425.6px)}55.392%{transform:translate(845.5px,415.4px)}55.600%{transform:translate(845.9px,405.0px)}55.809%{transform:translate(845.5px,394.6px)}56.012%{transform:translate(844.3px,384.4px)}56.205%{transform:translate(842.3px,375.0px)}56.383%{transform:translate(839.5px,366.5px)}56.543%{transform:translate(835.8px,359.3px)}56.685%{transform:translate(831.3px,353.8px)}56.811%{transform:translate(826.1px,350.3px)}56.935%{transform:translate(820.0px,349.0px)}57.767%{transform:translate(778.7px,343.0px)}59.860%{transform:translate(778.7px,343.0px)}61.856%{transform:translate(700.0px,405.0px)}63.949%{transform:translate(700.0px,405.0px)}65.185%{transform:translate(700.0px,467.0px)}67.278%{transform:translate(700.0px,467.0px)}69.672%{transform:translate(580.0px,461.0px)}69.999%{transform:translate(563.6px,459.7px)}70.291%{transform:translate(549.5px,456.2px)}70.554%{transform:translate(537.5px,450.7px)}70.796%{transform:translate(527.6px,443.5px)}71.024%{transform:translate(520.0px,435.0px)}71.241%{transform:translate(514.5px,425.6px)}71.453%{transform:translate(511.3px,415.4px)}71.663%{transform:translate(510.2px,405.0px)}71.872%{transform:translate(511.3px,394.6px)}72.084%{transform:translate(514.5px,384.4px)}72.302%{transform:translate(520.0px,375.0px)}72.529%{transform:translate(527.6px,366.5px)}72.771%{transform:translate(537.5px,359.3px)}73.035%{transform:translate(549.5px,353.8px)}73.326%{transform:translate(563.6px,350.3px)}73.653%{transform:translate(580.0px,349.0px)}74.486%{transform:translate(621.3px,343.0px)}76.578%{transform:translate(621.3px,343.0px)}78.575%{transform:translate(700.0px,405.0px)}80.667%{transform:translate(700.0px,405.0px)}81.903%{transform:translate(700.0px,467.0px)}83.996%{transform:translate(700.0px,467.0px)}85.231%{transform:translate(700.0px,529.0px)}87.324%{transform:translate(700.0px,529.0px)}88.560%{transform:translate(700.0px,591.0px)}90.653%{transform:translate(700.0px,591.0px)}91.888%{transform:translate(700.0px,653.0px)}93.981%{transform:translate(700.0px,653.0px)}95.217%{transform:translate(700.0px,715.0px)}100.000%{transform:translate(700.0px,715.0px)}}
+@keyframes fd-m3{0%{opacity:0}0.359%{opacity:0}1.734%{opacity:0}2.093%{opacity:1}2.970%{opacity:1}3.687%{opacity:0}5.062%{opacity:0}5.421%{opacity:1}6.298%{opacity:1}7.016%{opacity:0}8.391%{opacity:0}8.750%{opacity:1}9.627%{opacity:1}10.344%{opacity:0}11.719%{opacity:0}12.078%{opacity:1}13.716%{opacity:1}14.433%{opacity:0}15.808%{opacity:0}16.167%{opacity:1}17.805%{opacity:1}18.522%{opacity:0}19.897%{opacity:0}20.256%{opacity:1}21.133%{opacity:1}21.850%{opacity:0}23.226%{opacity:0}23.584%{opacity:1}30.684%{opacity:1}31.402%{opacity:0}32.777%{opacity:0}33.135%{opacity:1}34.012%{opacity:1}34.730%{opacity:0}36.105%{opacity:0}36.464%{opacity:1}42.763%{opacity:1}43.481%{opacity:0}44.856%{opacity:0}45.214%{opacity:1}46.091%{opacity:1}46.809%{opacity:0}48.184%{opacity:0}48.543%{opacity:1}49.420%{opacity:1}50.137%{opacity:0}51.513%{opacity:0}51.871%{opacity:1}57.409%{opacity:1}58.126%{opacity:0}59.501%{opacity:0}59.860%{opacity:1}61.498%{opacity:1}62.215%{opacity:0}63.590%{opacity:0}63.949%{opacity:1}64.826%{opacity:1}65.544%{opacity:0}66.919%{opacity:0}67.278%{opacity:1}74.127%{opacity:1}74.844%{opacity:0}76.219%{opacity:0}76.578%{opacity:1}78.216%{opacity:1}78.933%{opacity:0}80.309%{opacity:0}80.667%{opacity:1}81.544%{opacity:1}82.262%{opacity:0}83.637%{opacity:0}83.996%{opacity:1}84.873%{opacity:1}85.590%{opacity:0}86.965%{opacity:0}87.324%{opacity:1}88.201%{opacity:1}88.919%{opacity:0}90.294%{opacity:0}90.653%{opacity:1}91.529%{opacity:1}92.247%{opacity:0}93.622%{opacity:0}93.981%{opacity:1}94.858%{opacity:1}95.575%{opacity:0}100%{opacity:0}}
+.tk-m3{animation:mv-m3 33.45s linear infinite}
+.tk-m3 circle{animation:fd-m3 33.45s linear infinite}
+@keyframes hl-m3-P3{0%{opacity:0}0.003%{opacity:0}0.060%{opacity:1}2.093%{opacity:1}2.451%{opacity:0}100%{opacity:0}}
+.hl-m3-P3{animation:hl-m3-P3 33.45s linear infinite}
+@keyframes hl-m3-L3{0%{opacity:0}2.970%{opacity:0}3.388%{opacity:1}5.421%{opacity:1}5.780%{opacity:0}100%{opacity:0}}
+.hl-m3-L3{animation:hl-m3-L3 33.45s linear infinite}
+@keyframes hl-m3-PL{0%{opacity:0}6.298%{opacity:0}6.717%{opacity:1}8.750%{opacity:1}9.108%{opacity:0}100%{opacity:0}}
+.hl-m3-PL{animation:hl-m3-PL 33.45s linear infinite}
+@keyframes hl-m3-VP{0%{opacity:0}9.627%{opacity:0}10.045%{opacity:1}12.078%{opacity:1}12.437%{opacity:0}100%{opacity:0}}
+.hl-m3-VP{animation:hl-m3-VP 33.45s linear infinite}
+@keyframes hl-m3-EX-0{0%{opacity:0}13.716%{opacity:0}14.134%{opacity:1}16.167%{opacity:1}16.526%{opacity:0}74.127%{opacity:0}74.545%{opacity:1}76.578%{opacity:1}76.937%{opacity:0}100%{opacity:0}}
+.hl-m3-EX-0{animation:hl-m3-EX-0 33.45s linear infinite}
+@keyframes hl-m3-VE{0%{opacity:0}17.805%{opacity:0}18.223%{opacity:1}20.256%{opacity:1}20.615%{opacity:0}34.012%{opacity:0}34.431%{opacity:1}36.464%{opacity:1}36.823%{opacity:0}46.091%{opacity:0}46.510%{opacity:1}48.543%{opacity:1}48.902%{opacity:0}61.498%{opacity:0}61.916%{opacity:1}63.949%{opacity:1}64.308%{opacity:0}78.216%{opacity:0}78.634%{opacity:1}80.667%{opacity:1}81.026%{opacity:0}100%{opacity:0}}
+.hl-m3-VE{animation:hl-m3-VE 33.45s linear infinite}
+@keyframes hl-m3-LOG{0%{opacity:0}21.133%{opacity:0}21.552%{opacity:1}23.584%{opacity:1}23.943%{opacity:0}49.420%{opacity:0}49.838%{opacity:1}51.871%{opacity:1}52.230%{opacity:0}64.826%{opacity:0}65.245%{opacity:1}67.278%{opacity:1}67.636%{opacity:0}81.544%{opacity:0}81.963%{opacity:1}83.996%{opacity:1}84.354%{opacity:0}100%{opacity:0}}
+.hl-m3-LOG{animation:hl-m3-LOG 33.45s linear infinite}
+@keyframes hl-m3-EX-1{0%{opacity:0}30.684%{opacity:0}31.103%{opacity:1}33.135%{opacity:1}33.494%{opacity:0}42.763%{opacity:0}43.182%{opacity:1}45.214%{opacity:1}45.573%{opacity:0}100%{opacity:0}}
+.hl-m3-EX-1{animation:hl-m3-EX-1 33.45s linear infinite}
+@keyframes hl-m3-EX-2{0%{opacity:0}57.409%{opacity:0}57.827%{opacity:1}59.860%{opacity:1}60.219%{opacity:0}100%{opacity:0}}
+.hl-m3-EX-2{animation:hl-m3-EX-2 33.45s linear infinite}
+@keyframes hl-m3-W{0%{opacity:0}84.873%{opacity:0}85.291%{opacity:1}87.324%{opacity:1}87.683%{opacity:0}100%{opacity:0}}
+.hl-m3-W{animation:hl-m3-W 33.45s linear infinite}
+@keyframes hl-m3-VF{0%{opacity:0}88.201%{opacity:0}88.620%{opacity:1}90.653%{opacity:1}91.011%{opacity:0}100%{opacity:0}}
+.hl-m3-VF{animation:hl-m3-VF 33.45s linear infinite}
+@keyframes hl-m3-R3{0%{opacity:0}91.529%{opacity:0}91.948%{opacity:1}93.981%{opacity:1}94.340%{opacity:0}100%{opacity:0}}
+.hl-m3-R3{animation:hl-m3-R3 33.45s linear infinite}
+@keyframes hl-m3-S3{0%{opacity:0}94.858%{opacity:0}95.276%{opacity:1}100.000%{opacity:1}99.997%{opacity:0}100%{opacity:0}}
+.hl-m3-S3{animation:hl-m3-S3 33.45s linear infinite}</style>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
 <rect class="bg" width="940" height="780" rx="10"/>
 <rect class="panel" x="20" y="20" width="430" height="122" rx="10"/>
@@ -93,29 +94,29 @@
 <path class="edge" d="M205,372.0 V386.0" marker-end="url(#arr)"/>
 <path class="edge" d="M205,434.0 V448.0" marker-end="url(#arr)"/>
 <path class="edge ants" d="M205,496.0 V510.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,118.0 V132.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,180.0 V194.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,242.0 V256.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,304.0 V318.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,366.0 V380.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,428.0 V442.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,490.0 V504.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,552.0 V566.0" marker-end="url(#arr)"/>
-<path class="edge" d="M692,614.0 V628.0" marker-end="url(#arr)"/>
-<path class="edge ants" d="M692,676.0 V690.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,118.0 V132.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,180.0 V194.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,242.0 V256.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,304.0 V318.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,366.0 V380.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,428.0 V442.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,490.0 V504.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,552.0 V566.0" marker-end="url(#arr)"/>
+<path class="edge" d="M700,614.0 V628.0" marker-end="url(#arr)"/>
+<path class="edge ants" d="M700,676.0 V690.0" marker-end="url(#arr)"/>
 <path class="edge dash" d="M310.0,411 H324.0"/>
-<path class="edge dash" d="M797.0,405 H812.0"/>
-<path class="edge dash" d="M797.0,591 H812.0"/>
 <path class="edge ants" d="M100.0,405 C54.78,405 54.78,355 98.0,355" marker-end="url(#arr)"/>
 <text class="lbl" x="62.1" y="384.0" text-anchor="end">redo</text>
 <path class="edge ants" d="M100.0,281 C54.78,281 54.78,231 98.0,231" marker-end="url(#arr)"/>
 <text class="lbl" x="62.1" y="260.0" text-anchor="end">escalate</text>
-<path class="edge ants" d="M587.0,399 C541.78,399 541.78,349 585.0,349" marker-end="url(#arr)"/>
-<text class="lbl" x="557.1" y="378.0" text-anchor="start">redo</text>
-<path class="edge ants" d="M587.0,461 C480.6,461 480.6,349 585.0,349" marker-end="url(#arr)"/>
-<text class="lbl" x="503.2" y="409.0" text-anchor="end">reopen</text>
-<path class="edge ants" d="M587.0,151 C541.78,151 541.78,101 585.0,101" marker-end="url(#arr)"/>
-<text class="lbl" x="549.1" y="130.0" text-anchor="end">escalate</text>
+<path class="edge ants" d="M580.0,399 C534.78,399 534.78,349 578.0,349" marker-end="url(#arr)"/>
+<text class="lbl" x="550.1" y="378.0" text-anchor="start">redo</text>
+<path class="edge ants" d="M580.0,461 C486.9,461 486.9,349 578.0,349" marker-end="url(#arr)"/>
+<text class="lbl" x="506.2" y="409.0" text-anchor="end">reopen</text>
+<path class="edge ants" d="M580.0,151 C534.78,151 534.78,101 578.0,101" marker-end="url(#arr)"/>
+<text class="lbl" x="542.1" y="130.0" text-anchor="end">escalate</text>
+<path class="edge ants" d="M820.0,461 C854.58,461 854.58,349 822.0,349" marker-end="url(#arr)"/>
+<text class="lbl" x="849.9" y="409.0" text-anchor="start">next subtask</text>
 <rect x="35.0" y="75.0" width="120" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
 <rect class="hl hl-m1-P1" x="31.0" y="71.0" width="128" height="54" rx="27.0"/>
 <text x="95" y="95" text-anchor="middle" fill="#ffffff" class="nt">Human</text>
@@ -155,66 +156,73 @@
 <rect class="hl hl-m2-O2" x="320.0" y="384.0" width="124" height="54" rx="12"/>
 <text x="382" y="408" text-anchor="middle" fill="#111111" class="nt">Reviewer</text>
 <text x="382" y="424" text-anchor="middle" fill="#111111" class="ns">other family, if any</text>
-<rect x="587.0" y="72.0" width="210" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
-<rect class="hl hl-m3-P3" x="583.0" y="68.0" width="218" height="54" rx="27.0"/>
-<text x="692" y="92" text-anchor="middle" fill="#ffffff" class="nt">Human</text>
-<text x="692" y="108" text-anchor="middle" fill="#ffffff" class="ns">task + start questions</text>
-<rect x="587.0" y="134.0" width="210" height="46" rx="8" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
-<rect class="hl hl-m3-L3" x="583.0" y="130.0" width="218" height="54" rx="12"/>
-<text x="692" y="154" text-anchor="middle" fill="#ffffff" class="nt">Leader</text>
-<text x="692" y="170" text-anchor="middle" fill="#ffffff" class="ns">reads lessons, routes, applies rules</text>
-<rect x="587.0" y="196.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
-<rect class="hl hl-m3-PL" x="583.0" y="192.0" width="218" height="54" rx="12"/>
-<text x="692" y="216" text-anchor="middle" fill="#ffffff" class="nt">Planner</text>
-<text x="692" y="232" text-anchor="middle" fill="#ffffff" class="ns">subtasks ranked by impact</text>
-<rect x="587.0" y="258.0" width="210" height="46" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
-<rect class="hl hl-m3-VP" x="583.0" y="254.0" width="218" height="54" rx="12"/>
-<text x="692" y="278" text-anchor="middle" fill="#111111" class="nt">Senior reviewer</text>
-<text x="692" y="294" text-anchor="middle" fill="#111111" class="ns">checks the plan</text>
-<rect x="587.0" y="320.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
-<rect class="hl hl-m3-EX" x="583.0" y="316.0" width="218" height="54" rx="12"/>
-<text x="692" y="340" text-anchor="middle" fill="#ffffff" class="nt">Executors</text>
-<text x="692" y="356" text-anchor="middle" fill="#ffffff" class="ns">one per subtask</text>
-<rect x="587.0" y="382.0" width="210" height="46" rx="8" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<rect x="591.0" y="386.0" width="99.0" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
-<text x="640.5" y="403" text-anchor="middle" fill="#111111" class="nt">Senior</text>
-<text x="640.5" y="417" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
-<rect x="694.0" y="386.0" width="99.0" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
-<text x="743.5" y="403" text-anchor="middle" fill="#111111" class="nt">Specialist</text>
-<text x="743.5" y="417" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
-<rect class="hl hl-m3-VE" x="583.0" y="378.0" width="218" height="54" rx="12"/>
-<rect x="587.0" y="444.0" width="210" height="46" rx="8" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
-<rect class="hl hl-m3-LOG" x="583.0" y="440.0" width="218" height="54" rx="12"/>
-<text x="692" y="464" text-anchor="middle" fill="#ffffff" class="nt">Log</text>
-<text x="692" y="480" text-anchor="middle" fill="#ffffff" class="ns">results, verdicts, dependencies</text>
-<rect x="587.0" y="506.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
-<rect class="hl hl-m3-W" x="583.0" y="502.0" width="218" height="54" rx="12"/>
-<text x="692" y="526" text-anchor="middle" fill="#ffffff" class="nt">Writer</text>
-<text x="692" y="542" text-anchor="middle" fill="#ffffff" class="ns">final report</text>
-<rect x="587.0" y="568.0" width="210" height="46" rx="8" fill="none" stroke="#b45309" stroke-width="1.5"/>
-<rect x="591.0" y="572.0" width="99.0" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
-<text x="640.5" y="589" text-anchor="middle" fill="#111111" class="nt">Senior</text>
-<text x="640.5" y="603" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
-<rect x="694.0" y="572.0" width="99.0" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
-<text x="743.5" y="589" text-anchor="middle" fill="#111111" class="nt">Specialist</text>
-<text x="743.5" y="603" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
-<rect class="hl hl-m3-VF" x="583.0" y="564.0" width="218" height="54" rx="12"/>
-<rect x="587.0" y="630.0" width="210" height="46" rx="23.0" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
-<rect class="hl hl-m3-R3" x="583.0" y="626.0" width="218" height="54" rx="27.0"/>
-<text x="692" y="650" text-anchor="middle" fill="#ffffff" class="nt">Report page</text>
-<text x="692" y="666" text-anchor="middle" fill="#ffffff" class="ns">+ lesson line</text>
-<rect x="587.0" y="692.0" width="210" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
-<rect class="hl hl-m3-S3" x="583.0" y="688.0" width="218" height="54" rx="27.0"/>
-<text x="692" y="712" text-anchor="middle" fill="#ffffff" class="nt">Human sign-off</text>
-<text x="692" y="728" text-anchor="middle" fill="#ffffff" class="ns">if the result drives a decision</text>
-<rect x="812.0" y="382.0" width="106" height="46" rx="8" fill="#991b1b" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
-<rect class="hl hl-m3-A3" x="808.0" y="378.0" width="114" height="54" rx="12"/>
-<text x="865" y="402" text-anchor="middle" fill="#ffffff" class="nt">Adversary</text>
-<text x="865" y="418" text-anchor="middle" fill="#ffffff" class="ns">key results only</text>
-<rect x="812.0" y="568.0" width="106" height="46" rx="8" fill="#991b1b" stroke="#450a0a" stroke-width="1.5"/>
-<rect class="hl hl-m3-AF" x="808.0" y="564.0" width="114" height="54" rx="12"/>
-<text x="865" y="588" text-anchor="middle" fill="#ffffff" class="nt">Adversary</text>
-<text x="865" y="604" text-anchor="middle" fill="#ffffff" class="ns">final report</text>
+<rect x="580.0" y="72.0" width="240" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m3-P3" x="576.0" y="68.0" width="248" height="54" rx="27.0"/>
+<text x="700" y="92" text-anchor="middle" fill="#ffffff" class="nt">Human</text>
+<text x="700" y="108" text-anchor="middle" fill="#ffffff" class="ns">task + start questions</text>
+<rect x="580.0" y="134.0" width="240" height="46" rx="8" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
+<rect class="hl hl-m3-L3" x="576.0" y="130.0" width="248" height="54" rx="12"/>
+<text x="700" y="154" text-anchor="middle" fill="#ffffff" class="nt">Leader</text>
+<text x="700" y="170" text-anchor="middle" fill="#ffffff" class="ns">reads lessons, routes, applies rules</text>
+<rect x="580.0" y="196.0" width="240" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect class="hl hl-m3-PL" x="576.0" y="192.0" width="248" height="54" rx="12"/>
+<text x="700" y="216" text-anchor="middle" fill="#ffffff" class="nt">Planner</text>
+<text x="700" y="232" text-anchor="middle" fill="#ffffff" class="ns">splits into subtasks, ranks by impact</text>
+<rect x="580.0" y="258.0" width="240" height="46" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<rect class="hl hl-m3-VP" x="576.0" y="254.0" width="248" height="54" rx="12"/>
+<text x="700" y="278" text-anchor="middle" fill="#111111" class="nt">Senior reviewer</text>
+<text x="700" y="294" text-anchor="middle" fill="#111111" class="ns">checks the plan</text>
+<rect x="580.0" y="320.0" width="240" height="46" rx="8" fill="none" stroke="#14532d" stroke-width="1.5"/>
+<rect x="584.0" y="324.0" width="74.7" height="38" rx="5" fill="#16a34a" stroke="#14532d" stroke-width="1"/>
+<rect class="hl hl-m3-EX-0" x="581.0" y="321.0" width="80.7" height="44" rx="7"/>
+<text x="621.3" y="341" text-anchor="middle" fill="#ffffff" class="gt">Subtask 1</text>
+<text x="621.3" y="355" text-anchor="middle" fill="#ffffff" class="ns">executor</text>
+<rect x="662.7" y="324.0" width="74.7" height="38" rx="5" fill="#16a34a" stroke="#14532d" stroke-width="1"/>
+<rect class="hl hl-m3-EX-1" x="659.7" y="321.0" width="80.7" height="44" rx="7"/>
+<text x="700.0" y="341" text-anchor="middle" fill="#ffffff" class="gt">Subtask 2</text>
+<text x="700.0" y="355" text-anchor="middle" fill="#ffffff" class="ns">executor</text>
+<rect x="741.3" y="324.0" width="74.7" height="38" rx="5" fill="#16a34a" stroke="#14532d" stroke-width="1"/>
+<rect class="hl hl-m3-EX-2" x="738.3" y="321.0" width="80.7" height="44" rx="7"/>
+<text x="778.7" y="341" text-anchor="middle" fill="#ffffff" class="gt">Subtask 3</text>
+<text x="778.7" y="355" text-anchor="middle" fill="#ffffff" class="ns">executor</text>
+<rect x="580.0" y="382.0" width="240" height="46" rx="8" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<rect x="584.0" y="386.0" width="74.7" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
+<text x="621.3" y="403" text-anchor="middle" fill="#111111" class="gt">Senior</text>
+<text x="621.3" y="417" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
+<rect x="662.7" y="386.0" width="74.7" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
+<text x="700.0" y="403" text-anchor="middle" fill="#111111" class="gt">Specialist</text>
+<text x="700.0" y="417" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
+<rect x="741.3" y="386.0" width="74.7" height="38" rx="5" fill="#991b1b" stroke="#6b7280" stroke-dasharray="5 4" stroke-width="1.5"/>
+<text x="778.7" y="403" text-anchor="middle" fill="#ffffff" class="gt">Adversary</text>
+<text x="778.7" y="417" text-anchor="middle" fill="#ffffff" class="ns">key results</text>
+<rect class="hl hl-m3-VE" x="576.0" y="378.0" width="248" height="54" rx="12"/>
+<rect x="580.0" y="444.0" width="240" height="46" rx="8" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
+<rect class="hl hl-m3-LOG" x="576.0" y="440.0" width="248" height="54" rx="12"/>
+<text x="700" y="464" text-anchor="middle" fill="#ffffff" class="nt">Log</text>
+<text x="700" y="480" text-anchor="middle" fill="#ffffff" class="ns">results, verdicts, dependencies</text>
+<rect x="580.0" y="506.0" width="240" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect class="hl hl-m3-W" x="576.0" y="502.0" width="248" height="54" rx="12"/>
+<text x="700" y="526" text-anchor="middle" fill="#ffffff" class="nt">Writer</text>
+<text x="700" y="542" text-anchor="middle" fill="#ffffff" class="ns">final report</text>
+<rect x="580.0" y="568.0" width="240" height="46" rx="8" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<rect x="584.0" y="572.0" width="74.7" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
+<text x="621.3" y="589" text-anchor="middle" fill="#111111" class="gt">Senior</text>
+<text x="621.3" y="603" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
+<rect x="662.7" y="572.0" width="74.7" height="38" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1"/>
+<text x="700.0" y="589" text-anchor="middle" fill="#111111" class="gt">Specialist</text>
+<text x="700.0" y="603" text-anchor="middle" fill="#111111" class="ns">reviewer</text>
+<rect x="741.3" y="572.0" width="74.7" height="38" rx="5" fill="#991b1b" stroke="#450a0a" stroke-width="1"/>
+<text x="778.7" y="589" text-anchor="middle" fill="#ffffff" class="gt">Adversary</text>
+<text x="778.7" y="603" text-anchor="middle" fill="#ffffff" class="ns">always</text>
+<rect class="hl hl-m3-VF" x="576.0" y="564.0" width="248" height="54" rx="12"/>
+<rect x="580.0" y="630.0" width="240" height="46" rx="23.0" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
+<rect class="hl hl-m3-R3" x="576.0" y="626.0" width="248" height="54" rx="27.0"/>
+<text x="700" y="650" text-anchor="middle" fill="#ffffff" class="nt">Report page</text>
+<text x="700" y="666" text-anchor="middle" fill="#ffffff" class="ns">+ lesson line</text>
+<rect x="580.0" y="692.0" width="240" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m3-S3" x="576.0" y="688.0" width="248" height="54" rx="27.0"/>
+<text x="700" y="712" text-anchor="middle" fill="#ffffff" class="nt">Human sign-off</text>
+<text x="700" y="728" text-anchor="middle" fill="#ffffff" class="ns">if the result drives a decision</text>
 <g class="tk tk-m1"><circle r="15" class="halo"/><circle r="7" class="dot"/></g>
 <g class="tk tk-m2"><circle r="15" class="halo"/><circle r="7" class="dot"/></g>
 <g class="tk tk-m3"><circle r="15" class="halo"/><circle r="7" class="dot"/></g>

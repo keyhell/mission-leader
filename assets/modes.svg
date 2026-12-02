@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 780" width="940" height="780" role="img" aria-labelledby="ttl dsc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="ttl">mission-leader: three modes</title>
+<desc id="dsc">Mode 1: the leader does the work itself. Mode 2: a doer does the work and an independent reviewer checks it, sending it back for a redo when needed. Mode 3: a planner, executors, reviewers and a writer run the mission; results go to a shared log, and wrong earlier results are reopened. An animated dot follows one run through each mode.</desc>
+<style>
+:root{--bg:#ffffff;--panel:#f6f8fa;--border:#d0d7de;--text:#1f2328;--muted:#57606a;--edge:#6e7781;--tok:#ec4899}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--edge:#8b949e;--tok:#f472b6}}
+.bg{fill:var(--bg)}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.ptitle{fill:var(--text);font-size:14px;font-weight:600}
+.edge{stroke:var(--edge);stroke-width:1.6;fill:none}
+.dash{stroke-dasharray:5 4}
+.ants{stroke-dasharray:5 4;animation:ants 1.2s linear infinite}
+@keyframes ants{to{stroke-dashoffset:-18}}
+.lbl{fill:var(--muted);font-size:11px;font-style:italic}
+.ah{fill:var(--edge)}
+.nt{font-size:13px;font-weight:600}
+.ns{font-size:10.5px}
+.hl{fill:none;stroke:var(--tok);stroke-width:3;opacity:0}
+.halo{fill:var(--tok);opacity:.25}
+.dot{fill:var(--tok);stroke:var(--bg);stroke-width:2}
+.leg{fill:var(--text);font-size:11.5px}
+.legh{fill:var(--text);font-size:12px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.tk{display:none}.ants,.hl{animation:none!important}}
+
+@keyframes mv-m1{0.000%{transform:translate(95.0px,98.0px)}14.384%{transform:translate(95.0px,98.0px)}33.562%{transform:translate(235.0px,98.0px)}47.945%{transform:translate(235.0px,98.0px)}67.123%{transform:translate(375.0px,98.0px)}100.000%{transform:translate(375.0px,98.0px)}}
+@keyframes fd-m1{0%{opacity:0}2.466%{opacity:0}11.918%{opacity:0}14.384%{opacity:1}31.096%{opacity:1}36.027%{opacity:0}45.479%{opacity:0}47.945%{opacity:1}64.658%{opacity:1}69.589%{opacity:0}100%{opacity:0}}
+.tk-m1{animation:mv-m1 4.87s linear infinite}
+.tk-m1 circle{animation:fd-m1 4.87s linear infinite}
+@keyframes hl-m1-P1{0%{opacity:0}0.021%{opacity:0}0.411%{opacity:1}14.384%{opacity:1}16.849%{opacity:0}100%{opacity:0}}
+.hl-m1-P1{animation:hl-m1-P1 4.87s linear infinite}
+@keyframes hl-m1-L1{0%{opacity:0}31.096%{opacity:0}33.973%{opacity:1}47.945%{opacity:1}50.411%{opacity:0}100%{opacity:0}}
+.hl-m1-L1{animation:hl-m1-L1 4.87s linear infinite}
+@keyframes hl-m1-R1{0%{opacity:0}64.658%{opacity:0}67.534%{opacity:1}100.000%{opacity:1}99.979%{opacity:0}100%{opacity:0}}
+.hl-m1-R1{animation:hl-m1-R1 4.87s linear infinite}
+@keyframes mv-m2{0.000%{transform:translate(205.0px,225.0px)}6.359%{transform:translate(205.0px,225.0px)}10.115%{transform:translate(205.0px,287.0px)}16.474%{transform:translate(205.0px,287.0px)}20.229%{transform:translate(205.0px,349.0px)}26.588%{transform:translate(205.0px,349.0px)}30.344%{transform:translate(205.0px,411.0px)}36.703%{transform:translate(205.0px,411.0px)}43.073%{transform:translate(100.0px,405.0px)}43.555%{transform:translate(92.1px,404.4px)}43.984%{transform:translate(85.2px,402.9px)}44.367%{transform:translate(79.3px,400.4px)}44.715%{transform:translate(74.6px,397.2px)}45.036%{transform:translate(70.9px,393.4px)}45.338%{transform:translate(68.2px,389.2px)}45.628%{transform:translate(66.6px,384.7px)}45.912%{transform:translate(66.1px,380.0px)}46.196%{transform:translate(66.6px,375.3px)}46.486%{transform:translate(68.2px,370.8px)}46.788%{transform:translate(70.9px,366.6px)}47.109%{transform:translate(74.6px,362.8px)}47.457%{transform:translate(79.3px,359.6px)}47.840%{transform:translate(85.2px,357.1px)}48.268%{transform:translate(92.1px,355.6px)}48.751%{transform:translate(100.0px,355.0px)}55.121%{transform:translate(205.0px,349.0px)}61.480%{transform:translate(205.0px,349.0px)}65.235%{transform:translate(205.0px,411.0px)}71.595%{transform:translate(205.0px,411.0px)}75.350%{transform:translate(205.0px,473.0px)}81.709%{transform:translate(205.0px,473.0px)}85.464%{transform:translate(205.0px,535.0px)}100.000%{transform:translate(205.0px,535.0px)}}
+@keyframes fd-m2{0%{opacity:0}1.090%{opacity:0}5.269%{opacity:0}6.359%{opacity:1}9.024%{opacity:1}11.205%{opacity:0}15.384%{opacity:0}16.474%{opacity:1}19.139%{opacity:1}21.319%{opacity:0}25.498%{opacity:0}26.588%{opacity:1}29.253%{opacity:1}31.434%{opacity:0}35.613%{opacity:0}36.703%{opacity:1}54.030%{opacity:1}56.211%{opacity:0}60.390%{opacity:0}61.480%{opacity:1}64.145%{opacity:1}66.325%{opacity:0}70.504%{opacity:0}71.595%{opacity:1}74.259%{opacity:1}76.440%{opacity:0}80.619%{opacity:0}81.709%{opacity:1}84.374%{opacity:1}86.554%{opacity:0}100%{opacity:0}}
+.tk-m2{animation:mv-m2 11.01s linear infinite}
+.tk-m2 circle{animation:fd-m2 11.01s linear infinite}
+@keyframes hl-m2-P2{0%{opacity:0}0.009%{opacity:0}0.182%{opacity:1}6.359%{opacity:1}7.450%{opacity:0}100%{opacity:0}}
+.hl-m2-P2{animation:hl-m2-P2 11.01s linear infinite}
+@keyframes hl-m2-L2{0%{opacity:0}9.024%{opacity:0}10.296%{opacity:1}16.474%{opacity:1}17.564%{opacity:0}100%{opacity:0}}
+.hl-m2-L2{animation:hl-m2-L2 11.01s linear infinite}
+@keyframes hl-m2-D2{0%{opacity:0}19.139%{opacity:0}20.411%{opacity:1}26.588%{opacity:1}27.679%{opacity:0}54.030%{opacity:0}55.302%{opacity:1}61.480%{opacity:1}62.570%{opacity:0}100%{opacity:0}}
+.hl-m2-D2{animation:hl-m2-D2 11.01s linear infinite}
+@keyframes hl-m2-V2{0%{opacity:0}29.253%{opacity:0}30.525%{opacity:1}36.703%{opacity:1}37.793%{opacity:0}64.145%{opacity:0}65.417%{opacity:1}71.595%{opacity:1}72.685%{opacity:0}100%{opacity:0}}
+.hl-m2-V2{animation:hl-m2-V2 11.01s linear infinite}
+@keyframes hl-m2-O2{0%{opacity:0}29.253%{opacity:0}30.525%{opacity:1}36.703%{opacity:1}37.793%{opacity:0}64.145%{opacity:0}65.417%{opacity:1}71.595%{opacity:1}72.685%{opacity:0}100%{opacity:0}}
+.hl-m2-O2{animation:hl-m2-O2 11.01s linear infinite}
+@keyframes hl-m2-R2{0%{opacity:0}74.259%{opacity:0}75.531%{opacity:1}81.709%{opacity:1}82.799%{opacity:0}100%{opacity:0}}
+.hl-m2-R2{animation:hl-m2-R2 11.01s linear infinite}
+@keyframes hl-m2-S2{0%{opacity:0}84.374%{opacity:0}85.646%{opacity:1}100.000%{opacity:1}99.991%{opacity:0}100%{opacity:0}}
+.hl-m2-S2{animation:hl-m2-S2 11.01s linear infinite}
+@keyframes mv-m3{0.000%{transform:translate(692.0px,95.0px)}3.133%{transform:translate(692.0px,95.0px)}4.982%{transform:translate(692.0px,157.0px)}8.115%{transform:translate(692.0px,157.0px)}9.964%{transform:translate(692.0px,219.0px)}13.097%{transform:translate(692.0px,219.0px)}14.947%{transform:translate(692.0px,281.0px)}18.079%{transform:translate(692.0px,281.0px)}19.929%{transform:translate(692.0px,343.0px)}23.061%{transform:translate(692.0px,343.0px)}24.911%{transform:translate(692.0px,405.0px)}28.044%{transform:translate(692.0px,405.0px)}31.181%{transform:translate(587.0px,399.0px)}31.419%{transform:translate(579.1px,398.4px)}31.630%{transform:translate(572.2px,396.9px)}31.819%{transform:translate(566.3px,394.4px)}31.990%{transform:translate(561.6px,391.2px)}32.148%{transform:translate(557.9px,387.4px)}32.297%{transform:translate(555.2px,383.2px)}32.440%{transform:translate(553.6px,378.7px)}32.580%{transform:translate(553.1px,374.0px)}32.720%{transform:translate(553.6px,369.3px)}32.863%{transform:translate(555.2px,364.8px)}33.011%{transform:translate(557.9px,360.6px)}33.169%{transform:translate(561.6px,356.8px)}33.341%{transform:translate(566.3px,353.6px)}33.530%{transform:translate(572.2px,351.1px)}33.740%{transform:translate(579.1px,349.6px)}33.978%{transform:translate(587.0px,349.0px)}37.116%{transform:translate(692.0px,343.0px)}40.248%{transform:translate(692.0px,343.0px)}42.098%{transform:translate(692.0px,405.0px)}45.231%{transform:translate(692.0px,405.0px)}47.080%{transform:translate(692.0px,467.0px)}50.213%{transform:translate(692.0px,467.0px)}53.350%{transform:translate(587.0px,461.0px)}53.910%{transform:translate(568.3px,459.7px)}54.405%{transform:translate(552.1px,456.2px)}54.846%{transform:translate(538.4px,450.7px)}55.243%{transform:translate(527.1px,443.5px)}55.606%{transform:translate(518.4px,435.0px)}55.944%{transform:translate(512.2px,425.6px)}56.266%{transform:translate(508.4px,415.4px)}56.580%{transform:translate(507.2px,405.0px)}56.894%{transform:translate(508.4px,394.6px)}57.215%{transform:translate(512.2px,384.4px)}57.553%{transform:translate(518.4px,375.0px)}57.916%{transform:translate(527.2px,366.5px)}58.314%{transform:translate(538.4px,359.3px)}58.755%{transform:translate(552.1px,353.8px)}59.250%{transform:translate(568.3px,350.3px)}59.809%{transform:translate(587.0px,349.0px)}62.947%{transform:translate(692.0px,343.0px)}66.079%{transform:translate(692.0px,343.0px)}67.929%{transform:translate(692.0px,405.0px)}71.061%{transform:translate(692.0px,405.0px)}72.911%{transform:translate(692.0px,467.0px)}76.044%{transform:translate(692.0px,467.0px)}77.893%{transform:translate(692.0px,529.0px)}81.026%{transform:translate(692.0px,529.0px)}82.876%{transform:translate(692.0px,591.0px)}86.008%{transform:translate(692.0px,591.0px)}87.858%{transform:translate(692.0px,653.0px)}90.990%{transform:translate(692.0px,653.0px)}92.840%{transform:translate(692.0px,715.0px)}100.000%{transform:translate(692.0px,715.0px)}}
+@keyframes fd-m3{0%{opacity:0}0.537%{opacity:0}2.596%{opacity:0}3.133%{opacity:1}4.445%{opacity:1}5.519%{opacity:0}7.578%{opacity:0}8.115%{opacity:1}9.427%{opacity:1}10.501%{opacity:0}12.560%{opacity:0}13.097%{opacity:1}14.410%{opacity:1}15.484%{opacity:0}17.542%{opacity:0}18.079%{opacity:1}19.392%{opacity:1}20.466%{opacity:0}22.524%{opacity:0}23.061%{opacity:1}24.374%{opacity:1}25.448%{opacity:0}27.507%{opacity:0}28.044%{opacity:1}36.579%{opacity:1}37.653%{opacity:0}39.711%{opacity:0}40.248%{opacity:1}41.561%{opacity:1}42.635%{opacity:0}44.694%{opacity:0}45.231%{opacity:1}46.543%{opacity:1}47.617%{opacity:0}49.676%{opacity:0}50.213%{opacity:1}62.410%{opacity:1}63.484%{opacity:0}65.542%{opacity:0}66.079%{opacity:1}67.392%{opacity:1}68.466%{opacity:0}70.524%{opacity:0}71.061%{opacity:1}72.374%{opacity:1}73.448%{opacity:0}75.507%{opacity:0}76.044%{opacity:1}77.356%{opacity:1}78.430%{opacity:0}80.489%{opacity:0}81.026%{opacity:1}82.338%{opacity:1}83.413%{opacity:0}85.471%{opacity:0}86.008%{opacity:1}87.321%{opacity:1}88.395%{opacity:0}90.453%{opacity:0}90.990%{opacity:1}92.303%{opacity:1}93.377%{opacity:0}100%{opacity:0}}
+.tk-m3{animation:mv-m3 22.35s linear infinite}
+.tk-m3 circle{animation:fd-m3 22.35s linear infinite}
+@keyframes hl-m3-P3{0%{opacity:0}0.004%{opacity:0}0.090%{opacity:1}3.133%{opacity:1}3.670%{opacity:0}100%{opacity:0}}
+.hl-m3-P3{animation:hl-m3-P3 22.35s linear infinite}
+@keyframes hl-m3-L3{0%{opacity:0}4.445%{opacity:0}5.072%{opacity:1}8.115%{opacity:1}8.652%{opacity:0}100%{opacity:0}}
+.hl-m3-L3{animation:hl-m3-L3 22.35s linear infinite}
+@keyframes hl-m3-PL{0%{opacity:0}9.427%{opacity:0}10.054%{opacity:1}13.097%{opacity:1}13.634%{opacity:0}100%{opacity:0}}
+.hl-m3-PL{animation:hl-m3-PL 22.35s linear infinite}
+@keyframes hl-m3-VP{0%{opacity:0}14.410%{opacity:0}15.036%{opacity:1}18.079%{opacity:1}18.616%{opacity:0}100%{opacity:0}}
+.hl-m3-VP{animation:hl-m3-VP 22.35s linear infinite}
+@keyframes hl-m3-EX{0%{opacity:0}19.392%{opacity:0}20.018%{opacity:1}23.061%{opacity:1}23.598%{opacity:0}36.579%{opacity:0}37.205%{opacity:1}40.248%{opacity:1}40.785%{opacity:0}62.410%{opacity:0}63.036%{opacity:1}66.079%{opacity:1}66.616%{opacity:0}100%{opacity:0}}
+.hl-m3-EX{animation:hl-m3-EX 22.35s linear infinite}
+@keyframes hl-m3-VE{0%{opacity:0}24.374%{opacity:0}25.001%{opacity:1}28.044%{opacity:1}28.581%{opacity:0}41.561%{opacity:0}42.188%{opacity:1}45.231%{opacity:1}45.768%{opacity:0}67.392%{opacity:0}68.018%{opacity:1}71.061%{opacity:1}71.598%{opacity:0}100%{opacity:0}}
+.hl-m3-VE{animation:hl-m3-VE 22.35s linear infinite}
+@keyframes hl-m3-A3{0%{opacity:0}24.374%{opacity:0}25.001%{opacity:1}28.044%{opacity:1}28.581%{opacity:0}41.561%{opacity:0}42.188%{opacity:1}45.231%{opacity:1}45.768%{opacity:0}67.392%{opacity:0}68.018%{opacity:1}71.061%{opacity:1}71.598%{opacity:0}100%{opacity:0}}
+.hl-m3-A3{animation:hl-m3-A3 22.35s linear infinite}
+@keyframes hl-m3-LOG{0%{opacity:0}46.543%{opacity:0}47.170%{opacity:1}50.213%{opacity:1}50.750%{opacity:0}72.374%{opacity:0}73.001%{opacity:1}76.044%{opacity:1}76.581%{opacity:0}100%{opacity:0}}
+.hl-m3-LOG{animation:hl-m3-LOG 22.35s linear infinite}
+@keyframes hl-m3-W{0%{opacity:0}77.356%{opacity:0}77.983%{opacity:1}81.026%{opacity:1}81.563%{opacity:0}100%{opacity:0}}
+.hl-m3-W{animation:hl-m3-W 22.35s linear infinite}
+@keyframes hl-m3-VF{0%{opacity:0}82.338%{opacity:0}82.965%{opacity:1}86.008%{opacity:1}86.545%{opacity:0}100%{opacity:0}}
+.hl-m3-VF{animation:hl-m3-VF 22.35s linear infinite}
+@keyframes hl-m3-R3{0%{opacity:0}87.321%{opacity:0}87.947%{opacity:1}90.990%{opacity:1}91.527%{opacity:0}100%{opacity:0}}
+.hl-m3-R3{animation:hl-m3-R3 22.35s linear infinite}
+@keyframes hl-m3-S3{0%{opacity:0}92.303%{opacity:0}92.929%{opacity:1}100.000%{opacity:1}99.996%{opacity:0}100%{opacity:0}}
+.hl-m3-S3{animation:hl-m3-S3 22.35s linear infinite}</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+<rect class="bg" width="940" height="780" rx="10"/>
+<rect class="panel" x="20" y="20" width="430" height="122" rx="10"/>
+<text class="ptitle" x="36" y="46">Mode 1 · Answer directly</text>
+<rect class="panel" x="20" y="150" width="430" height="440" rx="10"/>
+<text class="ptitle" x="36" y="176">Mode 2 · Work and review</text>
+<rect class="panel" x="470" y="20" width="450" height="740" rx="10"/>
+<text class="ptitle" x="486" y="46">Mode 3 · Mission loop</text>
+<path class="edge" d="M155.0,98 H173.0" marker-end="url(#arr)"/>
+<path class="edge" d="M295.0,98 H313.0" marker-end="url(#arr)"/>
+<path class="edge" d="M205,248.0 V262.0" marker-end="url(#arr)"/>
+<path class="edge" d="M205,310.0 V324.0" marker-end="url(#arr)"/>
+<path class="edge" d="M205,372.0 V386.0" marker-end="url(#arr)"/>
+<path class="edge" d="M205,434.0 V448.0" marker-end="url(#arr)"/>
+<path class="edge ants" d="M205,496.0 V510.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,118.0 V132.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,180.0 V194.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,242.0 V256.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,304.0 V318.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,366.0 V380.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,428.0 V442.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,490.0 V504.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,552.0 V566.0" marker-end="url(#arr)"/>
+<path class="edge" d="M692,614.0 V628.0" marker-end="url(#arr)"/>
+<path class="edge ants" d="M692,676.0 V690.0" marker-end="url(#arr)"/>
+<path class="edge dash" d="M310.0,411 H324.0"/>
+<path class="edge dash" d="M797.0,405 H812.0"/>
+<path class="edge ants" d="M100.0,405 C54.78,405 54.78,355 98.0,355" marker-end="url(#arr)"/>
+<text class="lbl" x="62.1" y="384.0" text-anchor="end">redo</text>
+<path class="edge ants" d="M100.0,281 C54.78,281 54.78,231 98.0,231" marker-end="url(#arr)"/>
+<text class="lbl" x="62.1" y="260.0" text-anchor="end">escalate</text>
+<path class="edge ants" d="M587.0,399 C541.78,399 541.78,349 585.0,349" marker-end="url(#arr)"/>
+<text class="lbl" x="557.1" y="378.0" text-anchor="start">redo</text>
+<path class="edge ants" d="M587.0,461 C480.6,461 480.6,349 585.0,349" marker-end="url(#arr)"/>
+<text class="lbl" x="503.2" y="409.0" text-anchor="end">reopen</text>
+<path class="edge ants" d="M587.0,151 C541.78,151 541.78,101 585.0,101" marker-end="url(#arr)"/>
+<text class="lbl" x="549.1" y="130.0" text-anchor="end">escalate</text>
+<rect x="35.0" y="75.0" width="120" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m1-P1" x="31.0" y="71.0" width="128" height="54" rx="27.0"/>
+<text x="95" y="95" text-anchor="middle" fill="#ffffff" class="nt">Person</text>
+<text x="95" y="111" text-anchor="middle" fill="#ffffff" class="ns">task</text>
+<rect x="175.0" y="75.0" width="120" height="46" rx="8" fill="#16a34a" stroke="#1d4ed8" stroke-width="4"/>
+<rect class="hl hl-m1-L1" x="171.0" y="71.0" width="128" height="54" rx="12"/>
+<text x="235" y="95" text-anchor="middle" fill="#ffffff" class="nt">Leader</text>
+<text x="235" y="111" text-anchor="middle" fill="#ffffff" class="ns">does the work</text>
+<rect x="315.0" y="75.0" width="120" height="46" rx="23.0" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
+<rect class="hl hl-m1-R1" x="311.0" y="71.0" width="128" height="54" rx="27.0"/>
+<text x="375" y="103" text-anchor="middle" fill="#ffffff" class="nt">Result</text>
+<rect x="100.0" y="202.0" width="210" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m2-P2" x="96.0" y="198.0" width="218" height="54" rx="27.0"/>
+<text x="205" y="222" text-anchor="middle" fill="#ffffff" class="nt">Person</text>
+<text x="205" y="238" text-anchor="middle" fill="#ffffff" class="ns">task + start questions</text>
+<rect x="100.0" y="264.0" width="210" height="46" rx="8" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
+<rect class="hl hl-m2-L2" x="96.0" y="260.0" width="218" height="54" rx="12"/>
+<text x="205" y="284" text-anchor="middle" fill="#ffffff" class="nt">Leader</text>
+<text x="205" y="300" text-anchor="middle" fill="#ffffff" class="ns">reads lessons, decides, staffs</text>
+<rect x="100.0" y="326.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect class="hl hl-m2-D2" x="96.0" y="322.0" width="218" height="54" rx="12"/>
+<text x="205" y="346" text-anchor="middle" fill="#ffffff" class="nt">Doer</text>
+<text x="205" y="362" text-anchor="middle" fill="#ffffff" class="ns">leader or stronger model</text>
+<rect x="100.0" y="388.0" width="210" height="46" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<rect class="hl hl-m2-V2" x="96.0" y="384.0" width="218" height="54" rx="12"/>
+<text x="205" y="408" text-anchor="middle" fill="#111111" class="nt">Reviewer</text>
+<text x="205" y="424" text-anchor="middle" fill="#111111" class="ns">fresh context</text>
+<rect x="100.0" y="450.0" width="210" height="46" rx="23.0" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
+<rect class="hl hl-m2-R2" x="96.0" y="446.0" width="218" height="54" rx="27.0"/>
+<text x="205" y="470" text-anchor="middle" fill="#ffffff" class="nt">Report page</text>
+<text x="205" y="486" text-anchor="middle" fill="#ffffff" class="ns">+ lesson line</text>
+<rect x="100.0" y="512.0" width="210" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m2-S2" x="96.0" y="508.0" width="218" height="54" rx="27.0"/>
+<text x="205" y="532" text-anchor="middle" fill="#ffffff" class="nt">Person sign-off</text>
+<text x="205" y="548" text-anchor="middle" fill="#ffffff" class="ns">if the result drives a decision</text>
+<rect x="324.0" y="388.0" width="116" height="46" rx="8" fill="#f59e0b" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<rect class="hl hl-m2-O2" x="320.0" y="384.0" width="124" height="54" rx="12"/>
+<text x="382" y="408" text-anchor="middle" fill="#111111" class="nt">Reviewer</text>
+<text x="382" y="424" text-anchor="middle" fill="#111111" class="ns">other model family</text>
+<rect x="587.0" y="72.0" width="210" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m3-P3" x="583.0" y="68.0" width="218" height="54" rx="27.0"/>
+<text x="692" y="92" text-anchor="middle" fill="#ffffff" class="nt">Person</text>
+<text x="692" y="108" text-anchor="middle" fill="#ffffff" class="ns">task + start questions</text>
+<rect x="587.0" y="134.0" width="210" height="46" rx="8" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
+<rect class="hl hl-m3-L3" x="583.0" y="130.0" width="218" height="54" rx="12"/>
+<text x="692" y="154" text-anchor="middle" fill="#ffffff" class="nt">Leader</text>
+<text x="692" y="170" text-anchor="middle" fill="#ffffff" class="ns">reads lessons, routes, applies rules</text>
+<rect x="587.0" y="196.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect class="hl hl-m3-PL" x="583.0" y="192.0" width="218" height="54" rx="12"/>
+<text x="692" y="216" text-anchor="middle" fill="#ffffff" class="nt">Planner</text>
+<text x="692" y="232" text-anchor="middle" fill="#ffffff" class="ns">subtasks ranked by impact</text>
+<rect x="587.0" y="258.0" width="210" height="46" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<rect class="hl hl-m3-VP" x="583.0" y="254.0" width="218" height="54" rx="12"/>
+<text x="692" y="278" text-anchor="middle" fill="#111111" class="nt">Reviewer</text>
+<text x="692" y="294" text-anchor="middle" fill="#111111" class="ns">plan</text>
+<rect x="587.0" y="320.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect class="hl hl-m3-EX" x="583.0" y="316.0" width="218" height="54" rx="12"/>
+<text x="692" y="340" text-anchor="middle" fill="#ffffff" class="nt">Executors</text>
+<text x="692" y="356" text-anchor="middle" fill="#ffffff" class="ns">one per subtask</text>
+<rect x="587.0" y="382.0" width="210" height="46" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<rect class="hl hl-m3-VE" x="583.0" y="378.0" width="218" height="54" rx="12"/>
+<text x="692" y="402" text-anchor="middle" fill="#111111" class="nt">Reviewers</text>
+<text x="692" y="418" text-anchor="middle" fill="#111111" class="ns">every step</text>
+<rect x="587.0" y="444.0" width="210" height="46" rx="8" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
+<rect class="hl hl-m3-LOG" x="583.0" y="440.0" width="218" height="54" rx="12"/>
+<text x="692" y="464" text-anchor="middle" fill="#ffffff" class="nt">Log</text>
+<text x="692" y="480" text-anchor="middle" fill="#ffffff" class="ns">results, verdicts, dependencies</text>
+<rect x="587.0" y="506.0" width="210" height="46" rx="8" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect class="hl hl-m3-W" x="583.0" y="502.0" width="218" height="54" rx="12"/>
+<text x="692" y="526" text-anchor="middle" fill="#ffffff" class="nt">Writer</text>
+<text x="692" y="542" text-anchor="middle" fill="#ffffff" class="ns">final report</text>
+<rect x="587.0" y="568.0" width="210" height="46" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<rect class="hl hl-m3-VF" x="583.0" y="564.0" width="218" height="54" rx="12"/>
+<text x="692" y="588" text-anchor="middle" fill="#111111" class="nt">Reviewers + adversary</text>
+<text x="692" y="604" text-anchor="middle" fill="#111111" class="ns">final report</text>
+<rect x="587.0" y="630.0" width="210" height="46" rx="23.0" fill="#1f2937" stroke="#9ca3af" stroke-width="2"/>
+<rect class="hl hl-m3-R3" x="583.0" y="626.0" width="218" height="54" rx="27.0"/>
+<text x="692" y="650" text-anchor="middle" fill="#ffffff" class="nt">Report page</text>
+<text x="692" y="666" text-anchor="middle" fill="#ffffff" class="ns">+ lesson line</text>
+<rect x="587.0" y="692.0" width="210" height="46" rx="23.0" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<rect class="hl hl-m3-S3" x="583.0" y="688.0" width="218" height="54" rx="27.0"/>
+<text x="692" y="712" text-anchor="middle" fill="#ffffff" class="nt">Person sign-off</text>
+<text x="692" y="728" text-anchor="middle" fill="#ffffff" class="ns">if the result drives a decision</text>
+<rect x="812.0" y="382.0" width="106" height="46" rx="8" fill="#991b1b" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<rect class="hl hl-m3-A3" x="808.0" y="378.0" width="114" height="54" rx="12"/>
+<text x="865" y="402" text-anchor="middle" fill="#ffffff" class="nt">Adversary</text>
+<text x="865" y="418" text-anchor="middle" fill="#ffffff" class="ns">key steps</text>
+<rect class="panel" x="20" y="608" width="430" height="152" rx="10"/>
+<text class="legh" x="36" y="632">Legend</text>
+<rect x="36" y="648" width="22" height="14" rx="3" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
+<text class="leg" x="66" y="659">Leader: decides and routes</text>
+<rect x="241" y="648" width="22" height="14" rx="3" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<text class="leg" x="271" y="659">Doer</text>
+<rect x="36" y="670" width="22" height="14" rx="3" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<text class="leg" x="66" y="681">Reviewer</text>
+<rect x="241" y="670" width="22" height="14" rx="3" fill="#991b1b" stroke="#450a0a" stroke-width="1.5"/>
+<text class="leg" x="271" y="681">Adversary</text>
+<rect x="36" y="692" width="22" height="14" rx="3" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<text class="leg" x="66" y="703">Person</text>
+<rect x="241" y="692" width="22" height="14" rx="3" fill="#1f2937" stroke="#9ca3af" stroke-width="1.5"/>
+<text class="leg" x="271" y="703">Result, report, shared log</text>
+<rect x="36" y="714" width="22" height="14" rx="3" fill="#f59e0b" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text class="leg" x="66" y="725">Dashed box: optional</text>
+<path class="edge ants" d="M241,721 H263"/>
+<text class="leg" x="271" y="725">Sent back, or only if needed</text>
+<circle cx="47" cy="743" r="6" class="dot"/>
+<text class="leg" x="66" y="747">One run through each mode, with a redo and a reopened result</text>
+<g class="tk tk-m1"><circle r="15" class="halo"/><circle r="7" class="dot"/></g>
+<g class="tk tk-m2"><circle r="15" class="halo"/><circle r="7" class="dot"/></g>
+<g class="tk tk-m3"><circle r="15" class="halo"/><circle r="7" class="dot"/></g>
+</svg>
